@@ -1,11 +1,15 @@
 # Análisis de sismicidad en México con K-Means
 
-**Instituto Politécnico Nacional · Escuela Superior de Cómputo (ESCOM)**
-Unidad de aprendizaje: Desarrollo de aplicaciones para el análisis de datos
+**Instituto Politécnico Nacional ** 
+
+**Escuela Superior de Cómputo (ESCOM)**
+**Unidad de aprendizaje:** Desarrollo de aplicaciones para el análisis de datos
 Proyecto final · diciembre de 2026
 
-**Integrantes:** Pérez Valencia Nadia Paola · *[agrega aquí a los demás integrantes]*
-**Profesor:** *[nombre del profesor]* · **Grupo:** *[grupo]*
+**Integrantes:** Pérez Valencia Nadia Paola
+
+
+**Profesor:** Alejandro López Gomez · **Grupo:** 4AM1
 
 ---
 
