@@ -1,6 +1,6 @@
 # Análisis de sismicidad en México con K-Means
 
-**Instituto Politécnico Nacional ** 
+**Instituto Politécnico Nacional** 
 
 **Escuela Superior de Cómputo (ESCOM)**
 **Unidad de aprendizaje:** Desarrollo de aplicaciones para el análisis de datos
